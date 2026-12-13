@@ -1,16 +1,52 @@
-## Hi there 👋
+# Hi, I'm Hrutvik Verulkar 👋
 
-<!--
-**Hrutvik04/Hrutvik04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring SOC Analyst | Cybersecurity Learner
 
-Here are some ideas to get you started:
+I'm a B.Tech Computer Science graduate (2026), currently building my knowledge in cybersecurity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My career goal is to become a **SOC Analyst L1** and develop practical skills in security monitoring, threat detection, log analysis, and incident response.
+
+## 🎯 About Me
+
+- 🎓 B.Tech in Computer Science Engineering (2026)
+- 🔐 Interested in Cybersecurity and SOC Operations
+- 📚 Learning cybersecurity fundamentals
+- 💻 Building practical skills through hands-on labs
+- 🎯 Career Goal: SOC Analyst L1
+
+## 📖 Currently Learning
+
+- Cisco Networking Academy — Introduction to Cybersecurity
+- TuteDude — SOC Analyst Course
+- Networking Fundamentals
+- Linux Fundamentals
+- Windows Security
+
+## 🛠️ Technical Skills
+
+**Currently Developing:**
+- Networking Fundamentals
+- Linux Fundamentals
+- Windows Security
+- Cybersecurity Fundamentals
+
+## 🔬 Practical Learning
+
+- Windows Security Configuration Lab
+- Daily cybersecurity learning documentation
+
+## 📂 My Projects
+
+- [Cybersecurity Learning Journey](https://github.com/Hrutvik04/Cybersecurity-Learning-Journey)
+
+## 📈 My Goal
+
+To continuously learn, practice, document my progress, and develop the skills required to work as a SOC Analyst L1.
+
+## 📫 Connect With Me
+
+- GitHub: [Hrutvik04](https://github.com/Hrutvik04)
+
+---
+
+⭐ Thank you for visiting my profile!
